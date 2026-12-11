@@ -76,6 +76,7 @@ async function criar(req, res) {
         return res.status(201).json(novaTarefa);
 
     } catch (erro) {
+        console.error('Erro ao criar tarefa:', erro);
         return res.status(500).json({
             mensagem: 'Erro ao criar tarefa'
         });
